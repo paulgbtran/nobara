@@ -1,5 +1,5 @@
 blender
-boxes
+gnome-boxes
 brave-browser
 btop
 clamav
@@ -27,3 +27,4 @@ texlive-scheme-full
 torcs
 traceroute
 wireshark
+@virtualization
