@@ -1,0 +1,2 @@
+# Copy this into /etc/sudoers.d/clamav
+clamscan ALL = (ALL) NOPASSWD: SETENV: /usr/bin/notify-send
