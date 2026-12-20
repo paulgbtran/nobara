@@ -21,6 +21,14 @@ sudo systemctl edit clamav-clamonacc.service
 sudo systemctl start clamav-freshclam.service clamav-freshclam-once.timer clamav-clamonacc.service clamd@scan.service
 sudo systemctl enable clamav-freshclam.service clamav-freshclam-once.timer clamav-clamonacc.service clamd@scan.service
 
+# Installs and initializes rkhunter
+sudo dnf install rkhunter
+sudo rkhunter --update
+
 # Enable and start firewalld
 sudo systemctl start firewalld
 sudo systemctl enable firewalld
+
+# Configures firewalld
+sudo firewall-cmd --add-service=kdeconnect --permanent
+sudo firewall-cmd --reload
